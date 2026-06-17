@@ -50,10 +50,10 @@ We build *in* the future, and drag everyone else along.
 
 ---
 
-## 🔗 Links
+## 🔗 Repos
 
-- [Main Repo: ClawDroid](https://github.com/Wraient/ClawDroid) — the actual platform  
-- [Org: clawdriod](https://github.com/clawdriod) — agent ecosystem  
+- **[clawdriod/ClawDroid](https://github.com/clawdriod/ClawDroid)** 👈 **Lead Development Fork** — active dev happens here  
+- **[Wraient/ClawDroid](https://github.com/Wraient/ClawDroid)** — upstream original  
 
 ---
 
